@@ -1,60 +1,70 @@
 # 🌐 Portfolio
 
-A fully responsive, interactive, and animated portfolio website built with **React + Vite**, showcasing my skills, projects, and experience.  
-It’s packed with smooth animations, dynamic visuals, and a dash of personality, just like any good dev site should be :)
+A modern, responsive, and interactive portfolio website built with **React + Vite** to showcase my projects, technical skills, and experience. It features smooth animations, engaging visuals, and a clean user experience.
 
 ---
 
 ## 🚀 Features
 
-- 🎨 **Responsive Design**: works flawlessly across devices (mobile, tablet, desktop).  
-- 🧩 **Interactive Particle Background**: powered by `ts-particles`, follows your cursor and adds that ✨ vibe.  
-- 🌗 **Theme Toggler**: switch between light and dark modes effortlessly.  
-- 🌀 **Smooth Animations**: crafted using `GSAP` and `Framer Motion` for fluid transitions.  
-- 🦴 **Skeleton Loader Animation**: sleek loading screen before content renders.  
-- 📊 **Google Analytics 4 (GA4)**: integrated for visitor insights.  
-  > ⚠️ Note: May show console warnings if your browser has tracking prevention enabled.  
-- 📜 **Resume Section**: instantly view or download my resume.  
-- 💡 **Skills & Projects**: organized showcase of my technical stack and works.  
-- 📬 **Contact Form**: powered by `EmailJS` for direct messages without exposing email.  
+* 🎨 **Responsive Design** – Optimized for mobile, tablet, and desktop devices.
+* 🧩 **Interactive Background** – Dynamic particle effects that respond to user interaction.
+* 🌗 **Theme Toggle** – Seamlessly switch between light and dark modes.
+* 🌀 **Smooth Animations** – Built using Framer Motion and GSAP for fluid transitions.
+* 🦴 **Skeleton Loading Screen** – Elegant loading animation before the content appears.
+* 📊 **Analytics Integration** – Google Analytics 4 (GA4) and Vercel Web Analytics for visitor insights.
+* 📜 **Resume Section** – View or download my resume with a single click.
+* 💼 **Projects & Skills Showcase** – Highlighting my technical expertise and development work.
+* 📬 **Contact Form** – Integrated with EmailJS for secure and convenient communication.
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Frontend:**  
-- React + Vite  
-- TypeScript  
-- Tailwind CSS  
+### Frontend
 
-**Libraries & Tools:**  
-- Framer Motion  
-- GSAP  
-- ts-particles  
-- EmailJS  
-- Google Analytics 4  
+* React + Vite
+* JavaScript
+* Tailwind CSS
+
+### Libraries & Tools
+
+* Framer Motion
+* GSAP
+* tsParticles
+* EmailJS
+* Google Analytics 4
+* Vercel Web Analytics
 
 ---
 
 ## ⚙️ Setup Instructions
-### 🧩 Install Dependencies
+
+### Install Dependencies
+
 ```bash
 npm install
 ```
-### 💻 Run the Dev Server
+
+### Run the Development Server
+
 ```bash
 npm run dev
 ```
-### 🏗️ Build for Production
+
+### Build for Production
+
 ```bash
 npm run build
 ```
----
-## 🧠 Notes
-- 🧾 Integrated **Google Analytics 4 (GA4)** and **Vercel Web Analytics** for tracking user engagement.
-- ⚠️ GA4 may show console warnings if tracking is blocked by your browser, totally normal.
-- ⏳ The skeleton loader might slightly increase LCP, but it keeps the loading experience smooth and elegant.
+
 ---
 
-⭐ **Don’t forget to star this repo if you like the vibe!**
-  
+## 🧠 Notes
+
+* 📊 Google Analytics 4 (GA4) and Vercel Web Analytics are integrated for visitor tracking.
+* ⚠️ Some browsers may block analytics requests, which can produce harmless console warnings.
+* ⏳ A skeleton loader is used to improve the perceived loading experience.
+
+---
+
+🙌 **If you enjoyed exploring my portfolio, don't leave me hanging... give this repository a High Five! ✋✨**
