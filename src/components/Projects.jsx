@@ -31,15 +31,36 @@ const PROJECTS = [
     github: "https://github.com/KeerthiPriyaMalyala/blooptalk"
   },
   {
-    title: "EkoYatra",
-    description: "An interactive sustainability platform featuring carbon footprint estimation, waste exchange, environmental education, disaster risk alerts, composting guidance, eco-community networking, AR-based plant visualization, and success story sharing to encourage greener lifestyles.",
-    tech: [
-      "HTML5",
-      "CSS3",
-      "JavaScript"
-    ],
-    live: "https://ekoyatra.netlify.app/",
-    github: "https://github.com/KeerthiPriyaMalyala/ekoyatra"
+   title: "AstraOS",
+
+description: "An AI-powered civic governance platform for intelligent complaint analysis, resolution tracking, and citizen engagement.",
+
+tech: [
+
+"React",
+
+"Node.js",
+
+"Express.js",
+
+"MongoDB",
+
+"Python",
+
+"NLP",
+
+"ML",
+
+"YOLO",
+
+"Groq",
+
+"JWT"
+
+],
+
+    live: "https://astraoss.vercel.app/",
+    github: "https://github.com/KeerthiPriyaMalyala/astraos"
   }
 ];
 export default function Projects() {
