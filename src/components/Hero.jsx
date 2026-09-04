@@ -32,7 +32,7 @@ export default function Hero() {
           >
           
             <a
-            href="https://drive.google.com/file/d/1TK6E96RwZsqr0anR5TLorUTJ0lyyQsPo/view?usp=sharing"
+            href="https://drive.google.com/file/d/1Dxr_K_tUvHuYn9sMj1OTz2UMIIMwQ0RW/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center justify-center gap-3 rounded-full bg-gradient-to-r from-cyan-300 to-violet-500 px-7 py-4 font-semibold text-slate-950 transition hover:scale-105"
